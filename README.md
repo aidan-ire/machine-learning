@@ -21,12 +21,6 @@ jupyter notebook
 
 - `linear-regression-gradient-descent/lab1.csv` — `Hours` and `Scores` columns, read from the
   notebook's own folder.
-- `logistic-regression-diabetes/data/pima_diabetes.csv` — a local copy of the dataset. The notebook
-  downloads it from
+- `logistic-regression-diabetes/data/pima_diabetes.csv` — a local copy of the dataset. If it's
+  missing, the notebook downloads it from
   `https://raw.githubusercontent.com/jbrownlee/Datasets/master/pima-indians-diabetes.data.csv`.
-
-## Known issues
-
-- `log_reg_diabetes.ipynb`: the first cell saves the download to `../LAB 2/data/`, which is not this
-  folder's name, so running it creates a separate `LAB 2` folder next to this one. The rest of the
-  notebook reads from that path and runs normally.
